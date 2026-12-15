@@ -41,6 +41,7 @@ class TestOutrasLinguas(unittest.TestCase):
         self.assertEqual((r["app"], r["verbo"], r["comeca_s"]), ("spreadsheet", "open", 1.2))
         self.assertTrue(antecipa.analisar("Send the email to the customer")["espera_revisao"])
         self.assertFalse(antecipa.analisar("Draft only: open the email and reply")["espera_revisao"])
+        self.assertFalse(antecipa.analisar("Don\u2019t send: open the email and reply")["espera_revisao"])
 
     def test_espanhol(self):
         r = antecipa.analisar("Abre la hoja de cálculo de ventas y haz un gráfico por semana")

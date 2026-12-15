@@ -40,6 +40,7 @@ def palavras(texto):
 
 
 def analisar(texto, ppm=dados.PALAVRAS_POR_MINUTO):
+    texto = texto.replace("\u2019", "'").replace("\u2018", "'")  # apóstrofo curvo copiado de página
     ws = palavras(texto)
     seg = 60.0 / ppm
     total = len(ws) * seg
