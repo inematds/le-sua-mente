@@ -73,8 +73,9 @@ TRAVAS = ("sem enviar", "nao envie", "não envie", "so rascunho", "só rascunho"
           "sem apagar", "nao apague", "não apague", "sem publicar", "nao publique",
           "não publique", "me mostra antes", "me mostre antes",
           # inglês
-          "draft only", "just a draft", "don't send", "do not send", "without sending",
+          "draft only", "just a draft", "only a draft", "don't send", "do not send", "without sending",
           "don't delete", "do not delete", "without deleting", "don't publish", "show me first",
           # espanhol
-          "solo borrador", "sólo borrador", "sin enviar", "no envíes", "no envies", "sin borrar",
+          "solo borrador", "sólo borrador", "solo un borrador", "sólo un borrador",
+          "solo como borrador", "nada más un borrador", "nada mas un borrador", "sin enviar", "no envíes", "no envies", "sin borrar",
           "no borres", "sin publicar", "muéstrame antes", "muestrame antes")

@@ -34,7 +34,7 @@ Lee el repositorio https://github.com/inematds/le-sua-mente (el README.es.md y l
 |---|---|---|---|
 | 1 | Petición | pega la petición anterior en Claude Code o Codex y di que sí | 🧠 |
 | 2 | Descargar | `git clone https://github.com/inematds/le-sua-mente && cd le-sua-mente` | 🤖 |
-| 3 | Pruebas | `python3 -m unittest discover -s testes -t .` → `Ran 13 tests … OK` | ⚙️ |
+| 3 | Pruebas | `python3 -m unittest discover -s testes -t .` → `Ran 14 tests … OK` | ⚙️ |
 | 4 | Ejemplos | `python3 -m mente exemplos` → 4 peticiones formuladas de las dos formas. La que permite a la IA adelantarse ahorra 19,2 s | ⚙️ |
 | 5 | Medir tu petición | `python3 -m mente antecipa "Abre la hoja de cálculo de ventas y haz un gráfico"` → indica en qué palabra empieza la IA y muestra el aviso de riesgo | ⚙️ |
 | 6 | Próxima petición | `python3 -m mente proximo --historico meus-pedidos.txt` → 3 sugerencias y la puntuación de acierto (sin `--historico`, usa el ejemplo) | ⚙️ |
@@ -73,7 +73,7 @@ Planes aceptados en `escuta`: `pro100`, `pro200`, `pro500`, `pro500-fastest`, `b
 | `mente/proximo.py` | convierte cada petición en «verbo programa», cuenta qué viene después (cadena de Markov de 1 paso) y propone 3 sugerencias. Evalúa el predictor entrenándolo con el primer 60% de las peticiones y probándolo con el resto |
 | `mente/escuta.py` | cálculo de la cuota semanal y lista de precauciones |
 | `exemplos/historico.txt` | lista de EJEMPLO (inventada) con 50 peticiones de una tienda pequeña |
-| `testes/test_kit.py` | 13 pruebas |
+| `testes/test_kit.py` | 14 pruebas |
 
 ### Qué cubren las pruebas
 

@@ -34,8 +34,8 @@ Read README.en.md and the mente folder in the repository at https://github.com/i
 |---|---|---|---|
 | 1 | Paste the prompt | Paste the prompt above into Claude Code or Codex and say yes | 🧠 |
 | 2 | Download | `git clone https://github.com/inematds/le-sua-mente && cd le-sua-mente` | 🤖 |
-| 3 | Run the tests | `python3 -m unittest discover -s testes -t .` → `Ran 13 tests … OK` | ⚙️ |
-| 4 | Run the examples | `python3 -m mente exemplos` → 4 requests phrased both ways. The wording that lets the AI start early saves 19,2 s | ⚙️ |
+| 3 | Run the tests | `python3 -m unittest discover -s testes -t .` → `Ran 14 tests … OK` | ⚙️ |
+| 4 | Run the examples | `python3 -m mente exemplos` → 4 requests phrased both ways. The wording that lets the AI start early saves 19.2 s | ⚙️ |
 | 5 | Time your request | `python3 -m mente antecipa "Open the sales spreadsheet and make a chart"` → shows the word at which the AI can start and flags any risky action | ⚙️ |
 | 6 | Predict your next request | `python3 -m mente proximo --historico meus-pedidos.txt` → 3 suggestions and an accuracy score. Omit `--historico` to use the sample history | ⚙️ |
 | 7 | Check listening usage and safeguards | `python3 -m mente escuta --plano pro200 --minutos-dia 90` and `python3 -m mente cuidados` | ⚙️ |
@@ -73,13 +73,13 @@ Plans accepted by `escuta` are `pro100`, `pro200`, `pro500`, `pro500-fastest`, a
 | `mente/proximo.py` | Converts each request into a “verb + app” pair, counts what follows each pair using a 1-step Markov chain, and suggests 3 next requests. It measures accuracy by training on the first 60% and testing on the rest |
 | `mente/escuta.py` | Calculates weekly allowance usage and provides a safety checklist |
 | `exemplos/historico.txt` | Fictional sample history with 50 requests from a small shop |
-| `testes/test_kit.py` | 13 tests |
+| `testes/test_kit.py` | 14 tests |
 
 ### What the tests cover
 
-The timing tests cover requests that name the app and action up front (start at 1,2 s), requests that name no app (wait until the end), and risky actions with and without a safeguard. A risky action without a safeguard triggers a warning. The tests also check the “draft only” safeguard, all 4 example pairs (the wording that lets the AI start early always saves time), and how the kit identifies a request's intent.
+The timing tests cover requests that name the app and action up front (start at 1.2 s), requests that name no app (wait until the end), and risky actions with and without a safeguard. A risky action without a safeguard triggers a warning. The tests also check the “draft only” safeguard, all 4 example pairs (the wording that lets the AI start early always saves time), and how the kit identifies a request's intent.
 
-The remaining tests cover the predictor's accuracy on the sample history (16 out of 20, better than guessing), suggestions for a request the predictor has never seen, the listening calculation (7,5 h = 75% on Pro 200), invalid plans, requests in English and Spanish (app, action, risk, and safeguard), and all 5 commands from the command line.
+The remaining tests cover the predictor's accuracy on the sample history (16 out of 20, better than guessing), suggestions for a request the predictor has never seen, the listening calculation (7.5 h = 75% on Pro 200), invalid plans, requests in English and Spanish (app, action, risk, and safeguard), and all 5 commands from the command line.
 
 ### Limits
 

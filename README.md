@@ -34,7 +34,7 @@ Leia o repositório https://github.com/inematds/le-sua-mente (o README e a pasta
 |---|---|---|---|
 | 1 | Pedido | cola o pedido acima no Claude Code ou no Codex e diz sim | 🧠 |
 | 2 | Baixar | `git clone https://github.com/inematds/le-sua-mente && cd le-sua-mente` | 🤖 |
-| 3 | Testes | `python3 -m unittest discover -s testes -t .` → `Ran 13 tests … OK` | ⚙️ |
+| 3 | Testes | `python3 -m unittest discover -s testes -t .` → `Ran 14 tests … OK` | ⚙️ |
 | 4 | Exemplos | `python3 -m mente exemplos` → 4 pedidos nos dois jeitos; o jeito que antecipa ganha 19,2 s | ⚙️ |
 | 5 | Medir o seu pedido | `python3 -m mente antecipa "Abre a planilha de vendas e faz um gráfico"` → em que palavra a IA começa e o alerta de risco | ⚙️ |
 | 6 | Próximo pedido | `python3 -m mente proximo --historico meus-pedidos.txt` → 3 sugestões e a nota de acerto (sem `--historico`, usa o exemplo) | ⚙️ |
@@ -73,7 +73,7 @@ Planos aceitos em `escuta`: `pro100`, `pro200`, `pro500`, `pro500-fastest`, `bus
 | `mente/proximo.py` | transforma cada pedido em "verbo programa", conta o que vem depois (cadeia de Markov de 1 passo), sugere 3; avalia treinando nos 60% primeiros e testando no resto |
 | `mente/escuta.py` | conta da franquia semanal e a lista de cuidados |
 | `exemplos/historico.txt` | lista de EXEMPLO (inventada) com 50 pedidos de uma loja pequena |
-| `testes/test_kit.py` | 13 testes |
+| `testes/test_kit.py` | 14 testes |
 
 ### O que os testes cobrem
 

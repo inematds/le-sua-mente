@@ -47,6 +47,12 @@ class TestOutrasLinguas(unittest.TestCase):
         self.assertEqual((r["app"], r["comeca_s"]), ("hoja", 1.2))
         self.assertTrue(antecipa.analisar("Escribe un correo al cliente y envíalo")["espera_revisao"])
         self.assertFalse(antecipa.analisar("Solo borrador: abre el correo y responde")["espera_revisao"])
+        self.assertFalse(antecipa.analisar("Solo un borrador: escribe un correo al cliente y envíalo")["espera_revisao"])
+
+    def test_verbo_da_trava_nao_conta(self):
+        r = antecipa.analisar("Sin enviar: abre el correo y escribe al cliente")
+        self.assertEqual(r["verbo"], "abre")
+        self.assertEqual(antecipa.analisar("Sem enviar, abre o email e escreve")["verbo"], "abre")
 
 
 class TestProximo(unittest.TestCase):

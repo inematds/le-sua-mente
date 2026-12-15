@@ -23,6 +23,18 @@ def _sem_acento(t):
     return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
 
 
+def _indices_trava(ws):
+    """Índices das palavras que fazem parte de uma trava ("sem enviar", "draft only")."""
+    base = [_sem_acento(_norm(w)) for w in ws]
+    fora = set()
+    for trava in dados.TRAVAS:
+        tw = [_sem_acento(x) for x in trava.split()]
+        for i in range(len(base) - len(tw) + 1):
+            if base[i:i + len(tw)] == tw:
+                fora.update(range(i, i + len(tw)))
+    return fora
+
+
 def palavras(texto):
     return [w for w in re.split(r"\s+", texto.strip()) if w]
 
@@ -34,7 +46,10 @@ def analisar(texto, ppm=dados.PALAVRAS_POR_MINUTO):
     app = verbo = None
     i_app = i_verbo = None
     risco = None
+    dentro_trava = _indices_trava(ws)
     for i, w in enumerate(ws):
+        if i in dentro_trava:  # "sem enviar": o verbo proibido não é a ação do pedido
+            continue
         n = _norm(w)
         if app is None and (n in dados.APPS or _sem_acento(n) in dados.APPS):
             app, i_app = n, i
@@ -81,7 +96,8 @@ def texto_relatorio(r):
     ]
     if r["espera_revisao"]:
         linhas.append(f"  Atenção: '{r['risco']}' é ação de risco; a ação final espera você revisar."
-                      " Diga 'só rascunho' ou 'sem enviar' logo no começo para adiantar mais.")
+                      " Diga a trava logo no começo para adiantar mais: 'só rascunho' / 'sem enviar'"
+                      " (inglês: 'draft only' / 'don't send'; espanhol: 'solo un borrador' / 'sin enviar').")
     elif r["trava"]:
         linhas.append(f"  Trava dita: '{r['trava']}'. Dá para adiantar até o rascunho.")
     return "\n".join(linhas)
