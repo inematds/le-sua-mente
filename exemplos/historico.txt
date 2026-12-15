@@ -1,0 +1,52 @@
+# Histórico de EXEMPLO (inventado para o kit): duas semanas de pedidos de quem cuida de uma loja pequena.
+# Troque pelo seu: um pedido por linha, na ordem em que você pediu.
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a resposta para o cliente que perguntou do prazo, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Abre o calendário e mostra as entregas da semana
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a resposta sobre a troca, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Pesquisa no navegador o preço do frete para Curitiba
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a confirmação do pedido, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Abre o calendário e mostra as entregas da semana
+Cria no canva o post da promoção de sexta
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a resposta para quem pediu desconto, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Pesquisa no navegador o preço do frete para Salvador
+Abre a pasta de notas fiscais e organiza por mês
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a resposta sobre o atraso, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Abre o calendário e mostra as entregas da semana
+Cria no canva o post do produto novo
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a resposta para o fornecedor, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Pesquisa no navegador o preço do frete para Manaus
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a confirmação da troca, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Abre o calendário e mostra as entregas da semana
+Abre a pasta de notas fiscais e organiza por mês
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a resposta sobre o prazo, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Cria no canva o post da promoção de sábado
+Pesquisa no navegador o preço do frete para Belém
+Abre o email e lista as mensagens de clientes de hoje
+Escreve no email a resposta para quem reclamou, só rascunho
+Abre a planilha de pedidos e marca os que já saíram
+Monta na planilha o total vendido ontem
+Abre o calendário e mostra as entregas da semana
