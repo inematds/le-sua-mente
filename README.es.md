@@ -26,6 +26,26 @@ Lee el repositorio https://github.com/inematds/le-sua-mente (el README.es.md y l
 - **¿Dónde descargarlo?** No hay instalador. El kit es una carpeta con archivos de Python. Repositorio: **https://github.com/inematds/le-sua-mente**
 - **¿Quieres el kit completo de Skydive** (horas del plan, Skydive o código, peticiones listas para usar)? **https://inematds.github.io/skydive/guia/es/**
 
+## Qué incluye el kit
+
+Este kit te ayuda a practicar instrucciones que la IA puede adelantar mientras hablas, con protección en las acciones de riesgo y el cálculo de lo que consume la escucha. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Medidor de anticipación](mente/antecipa.py)**: muestra, en una simulación, en qué palabra de la instrucción ya puede empezar la IA y cuántos segundos ahorras.
+- **[Aviso de acción de riesgo](mente/antecipa.py)**: avisa cuando la instrucción pide enviar, borrar o pagar sin una protección, como “solo un borrador”.
+- **[Cuatro instrucciones en dos versiones](mente/antecipa.py)**: compara la forma habitual con la forma que se anticipa y suma los segundos ahorrados en la simulación.
+- **[Predictor de la próxima instrucción](mente/proximo.py)**: lee tu lista de instrucciones, sugiere tres para después de la última y muestra cuántas veces acertó en la prueba.
+- **[Cálculo de la escucha activa](mente/escuta.py)**: calcula cuánto de tu cuota semanal (el límite de uso del plan) consumes con los minutos por día que indiques.
+- **[Lista de precauciones](mente/escuta.py)**: muestra nueve precauciones para revisar antes, durante y después de usar Skydive.
+
+**Qué más incluye**
+
+- **[Cifras y listas de palabras](mente/dados.py)**: guarda las horas de cada plan y las palabras que el medidor reconoce en portugués, inglés y español.
+- **[Lista de instrucciones de ejemplo](exemplos/historico.txt)**: trae 50 instrucciones inventadas de una tienda pequeña, para que pruebes el predictor antes de usar tu propia lista.
+- **[Playbook (en portugués)](PLAYBOOK.md)**: enseña a construir el kit desde cero, paso a paso, con una instrucción lista para pegar en tu IA.
+- **[Pruebas automáticas](testes/test_kit.py)**: comprueba, en 14 pruebas, si el medidor, el predictor y el cálculo de la escucha responden como se espera.
+
 ## El proceso, de principio a fin (8 pasos)
 
 🧠 = tú, en una sesión con tu IA o en el Mac · ⚙️ = script del kit (sin IA ni internet) · 🤖 = Claude Code o Codex ejecutando el paso por ti

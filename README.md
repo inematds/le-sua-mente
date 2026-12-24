@@ -26,6 +26,26 @@ Leia o repositório https://github.com/inematds/le-sua-mente (o README e a pasta
 - **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos Python. Repositório: **https://github.com/inematds/le-sua-mente**
 - **Quer o kit Skydive completo** (horas do plano, Skydive ou código, pedidos prontos)? **https://inematds.github.io/skydive/guia/**
 
+## O que vem no kit
+
+Este kit serve para você treinar pedidos que a IA consegue adiantar enquanto você fala, com trava nas ações de risco e a conta do gasto da escuta. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Medidor de antecipação](mente/antecipa.py)**: mostra, numa simulação, em que palavra do pedido a IA já pode começar e quantos segundos você ganha.
+- **[Alerta de ação de risco](mente/antecipa.py)**: avisa quando o pedido manda enviar, apagar ou pagar sem uma trava, como “só rascunho”.
+- **[Quatro pedidos em dois jeitos](mente/antecipa.py)**: compara o jeito comum com o jeito que antecipa e soma os segundos ganhos na simulação.
+- **[Previsor do próximo pedido](mente/proximo.py)**: lê a lista dos seus pedidos, sugere três para depois do último e mostra quantas vezes acertou no teste.
+- **[Conta da escuta ligada](mente/escuta.py)**: calcula quanto da franquia semanal (o limite de uso do plano) você gasta com os minutos por dia que informar.
+- **[Lista de cuidados](mente/escuta.py)**: mostra nove cuidados para conferir antes, durante e depois de usar o Skydive.
+
+**O que vem junto**
+
+- **[Números e listas de palavras](mente/dados.py)**: guarda as horas de cada plano e as palavras que o medidor reconhece em português, inglês e espanhol.
+- **[Lista de pedidos de exemplo](exemplos/historico.txt)**: traz 50 pedidos inventados de uma loja pequena, para você testar o previsor antes de usar a sua lista.
+- **[Playbook](PLAYBOOK.md)**: ensina a construir o kit do zero, passo a passo, com um pedido pronto para colar na sua IA.
+- **[Testes automáticos](testes/test_kit.py)**: confere, em 14 testes, se o medidor, o previsor e a conta da escuta respondem como esperado.
+
 ## O processo, do início ao fim (8 passos)
 
 🧠 = você, numa sessão com a sua IA ou no Mac · ⚙️ = script do kit (sem IA, sem internet) · 🤖 = Claude Code/Codex rodando por você

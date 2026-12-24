@@ -26,6 +26,26 @@ Read README.en.md and the mente folder in the repository at https://github.com/i
 - **Where can you download it?** Download or clone the repository to get the folder of Python files. **https://github.com/inematds/le-sua-mente**
 - **Want the full Skydive kit?** It covers hours by plan, when to use Skydive or code, and ready-to-use prompts. **https://inematds.github.io/skydive/guia/en/**
 
+## What’s in the kit
+
+This kit helps you practice prompts the AI can get a head start on while you're still talking, with a safeguard on risky actions and a tally of how much of your usage limit listening uses. Here’s what you get:
+
+**The main parts**
+
+- **[Early-start meter](mente/antecipa.py)**: shows, in a simulation, which word of your prompt lets the AI start and how many seconds you save.
+- **[Risky action alert](mente/antecipa.py)**: warns you when the prompt says to send, delete, or pay without a safeguard, like “draft only.”
+- **[Four prompts in two styles](mente/antecipa.py)**: compares the standard style with the early-start style and adds up the seconds saved in the simulation.
+- **[Next-prompt predictor](mente/proximo.py)**: reads your list of prompts, suggests three to follow the last one, and shows how often it got it right in the test.
+- **[Listening usage tally](mente/escuta.py)**: calculates how much of your weekly allowance (your plan's usage limit) you use based on the minutes per day you enter.
+- **[Safeguards checklist](mente/escuta.py)**: shows nine things to check before, during, and after using Skydive.
+
+**What's included**
+
+- **[Numbers and word lists](mente/dados.py)**: stores the hours for each plan and the words the meter recognizes in Portuguese, English, and Spanish.
+- **[Example prompt list](exemplos/historico.txt)**: includes 50 made-up prompts from a small shop, so you can test the predictor before using your own list.
+- **[Playbook (in Portuguese)](PLAYBOOK.md)**: teaches you to build the kit from scratch, step by step, with a ready-made prompt to paste into your AI.
+- **[Automated tests](testes/test_kit.py)**: checks, across 14 tests, whether the meter, the predictor, and the listening tally respond as expected.
+
 ## The process, from start to finish (8 steps)
 
 🧠 = you, in a session with your AI or on your Mac · ⚙️ = kit script (runs offline without AI) · 🤖 = Claude Code or Codex running commands for you
