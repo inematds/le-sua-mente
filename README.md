@@ -26,6 +26,13 @@ Leia o repositório https://github.com/inematds/le-sua-mente (o README e a pasta
 - **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos Python. Repositório: **https://github.com/inematds/le-sua-mente**
 - **Quer o kit Skydive completo** (horas do plano, Skydive ou código, pedidos prontos)? **https://inematds.github.io/skydive/guia/**
 
+## Quanto custa
+
+O guia e o kit são gratuitos e o kit roda no seu computador sem cobrança por uso. Se a sua IA rodar o kit por você, gasta o limite do plano que você já tem. O Skydive é à parte: pede Mac e plano pago da OpenAI. Confira o preço no site oficial.
+
+- **🧠 IA:** O Claude Code ou o Codex lê o kit, explica, roda os comandos e reescreve seus pedidos. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O medidor, o previsor, a conta da escuta e a lista de cuidados rodam em Python 3, sem IA e sem internet.
+
 ## O que vem no kit
 
 Este kit serve para você treinar pedidos que a IA consegue adiantar enquanto você fala, com trava nas ações de risco e a conta do gasto da escuta. Para isso, você recebe:

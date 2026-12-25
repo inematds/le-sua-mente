@@ -26,6 +26,13 @@ Read README.en.md and the mente folder in the repository at https://github.com/i
 - **Where can you download it?** Download or clone the repository to get the folder of Python files. **https://github.com/inematds/le-sua-mente**
 - **Want the full Skydive kit?** It covers hours by plan, when to use Skydive or code, and ready-to-use prompts. **https://inematds.github.io/skydive/guia/en/**
 
+## How much it costs
+
+The guide and the kit are free, and the kit runs on your computer with no usage fees. If your AI runs the kit for you, it uses the limit of the plan you already have. Skydive is separate: it requires a Mac and a paid OpenAI plan. Check the price on the official site.
+
+- **🧠 AI:** Claude Code or Codex reads the kit, explains it, runs the commands, and rewrites your prompts. This uses your plan's limit.
+- **⚙️ Software, no AI:** The meter, the predictor, the listening calculation, and the list of safeguards run on Python 3, with no AI and no internet.
+
 ## What’s in the kit
 
 This kit helps you practice prompts the AI can get a head start on while you're still talking, with a safeguard on risky actions and a tally of how much of your usage limit listening uses. Here’s what you get:
